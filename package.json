@@ -1,0 +1,18 @@
+{
+  "name": "itachi",
+  "version": "1.0.0",
+  "description": "An interactive, full-screen, multilingual AI Anime Character Universe web application with a Node.js backend, expandable 22-anime character database, voice input/output, and original anime-inspired animated character portraits.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dotenv": "^18.0.10"
+  }
+}

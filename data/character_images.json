@@ -1,0 +1,605 @@
+[
+  {
+    "id": "inosuke",
+    "name": "Inosuke Hashibira",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg",
+    "image_source": "AniList Character DB (ID: 129130, \"Inosuke Hashibira\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kanao",
+    "name": "Kanao Tsuyuri",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139038-OcOoDUyLEsRn.png",
+    "image_source": "AniList Character DB (ID: 139038, \"Kanao Tsuyuri\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "genya",
+    "name": "Genya Shinazugawa",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg",
+    "image_source": "AniList Character DB (ID: 137776, \"Genya Shinazugawa\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "giyu",
+    "name": "Giyu Tomioka",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
+    "image_source": "AniList Character DB (ID: 130050, \"Giyuu Tomioka\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "shinobu",
+    "name": "Shinobu Kocho",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png",
+    "image_source": "AniList Character DB (ID: 136070, \"Shinobu Kochou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "rengoku",
+    "name": "Kyojuro Rengoku",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
+    "image_source": "AniList Character DB (ID: 129133, \"Kyoujurou Rengoku\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "tengen",
+    "name": "Tengen Uzui",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png",
+    "image_source": "AniList Character DB (ID: 136071, \"Tengen Uzui\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "mitsuri",
+    "name": "Mitsuri Kanroji",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png",
+    "image_source": "AniList Character DB (ID: 136072, \"Mitsuri Kanroji\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "muichiro",
+    "name": "Muichiro Tokito",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png",
+    "image_source": "AniList Character DB (ID: 136069, \"Muichirou Tokitou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "sanemi",
+    "name": "Sanemi Shinazugawa",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137774-O1iYrnGLB71l.png",
+    "image_source": "AniList Character DB (ID: 137774, \"Sanemi Shinazugawa\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "obanai",
+    "name": "Obanai Iguro",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg",
+    "image_source": "AniList Character DB (ID: 137777, \"Obanai Iguro\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "gyomei",
+    "name": "Gyomei Himejima",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137778-H4Uzb9cSCvZ6.jpg",
+    "image_source": "AniList Character DB (ID: 137778, \"Gyoumei Himejima\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kagaya",
+    "name": "Kagaya Ubuyashiki",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137808-4yA8XQUDrAho.png",
+    "image_source": "AniList Character DB (ID: 137808, \"Kagaya Ubuyashiki\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "akaza",
+    "name": "Akaza",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141694-0COi0GVXPuEn.png",
+    "image_source": "AniList Character DB (ID: 141694, \"Akaza\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "doma",
+    "name": "Doma",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b144591-v2yrXtHorZFS.png",
+    "image_source": "AniList Character DB (ID: 144591, \"Douma\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kokushibo",
+    "name": "Kokushibo",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b141918-Bfgq88XJFOPz.png",
+    "image_source": "AniList Character DB (ID: 141918, \"Kokushibo\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "rui",
+    "name": "Rui",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139739-BP0eUt2P9pRv.png",
+    "image_source": "AniList Character DB (ID: 139739, \"Rui\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "daki",
+    "name": "Daki",
+    "anime": "Demon Slayer",
+    "image": "/assets/daki.png",
+    "image_source": "Demon Slayer: Kimetsu no Yaiba Anime (Entertainment District Arc) — Official ufotable character design",
+    "license": "Official anime promotional character visual (cropped upper-body portrait)",
+    "verified": true
+  },
+  {
+    "id": "gyutaro",
+    "name": "Gyutaro",
+    "anime": "Demon Slayer",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139735-o4G63Po27zND.png",
+    "image_source": "AniList Character DB (ID: 139735, \"Gyuutarou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "sakura",
+    "name": "Sakura Haruno",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png",
+    "image_source": "AniList Character DB (ID: 145, \"Sakura Haruno\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kakashi",
+    "name": "Kakashi Hatake",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
+    "image_source": "AniList Character DB (ID: 85, \"Kakashi Hatake\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "obito",
+    "name": "Obito Uchiha",
+    "anime": "Naruto Shippuden",
+    "image": "/assets/characters/obito_uchiha.png",
+    "image_source": "AniList Character DB (ID: 3149, Tobi, NARUTO: Shippuuden) - stored locally",
+    "license": "Public AniList API reference URL saved locally",
+    "verified": true
+  },
+  {
+    "id": "shikamaru",
+    "name": "Shikamaru Nara",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg",
+    "image_source": "AniList Character DB (ID: 2007, \"Shikamaru Nara\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "rock-lee",
+    "name": "Rock Lee",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
+    "image_source": "AniList Character DB (ID: 306, \"Rock Lee\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "neji",
+    "name": "Neji Hyuga",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1694-TL4obouDwJ7k.jpg",
+    "image_source": "AniList Character DB (ID: 1694, \"Neji Hyuuga\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "gaara",
+    "name": "Gaara",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png",
+    "image_source": "AniList Character DB (ID: 1662, \"Gaara\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "jiraiya",
+    "name": "Jiraiya",
+    "anime": "Naruto",
+    "image": "",
+    "image_source": "unavailable",
+    "license": "none",
+    "verified": false
+  },
+  {
+    "id": "tsunade",
+    "name": "Tsunade",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2767-r61Cj9v8I0wl.png",
+    "image_source": "AniList Character DB (ID: 2767, \"Tsunade Senju\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "orochimaru",
+    "name": "Orochimaru",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2455-V9tLMS3TIgJW.png",
+    "image_source": "AniList Character DB (ID: 2455, \"Orochimaru\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "minato",
+    "name": "Minato Namikaze",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png",
+    "image_source": "AniList Character DB (ID: 2535, \"Minato Namikaze\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kushina",
+    "name": "Kushina Uzumaki",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b7302-KQ6ddZtOkvUf.png",
+    "image_source": "AniList Character DB (ID: 7302, \"Kushina Uzumaki\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "pain",
+    "name": "Pain",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png",
+    "image_source": "AniList Character DB (ID: 3180, \"Pain\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "konan",
+    "name": "Konan",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/3179-YVD5zJSYrnPg.jpg",
+    "image_source": "AniList Character DB (ID: 3179, \"Konan\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "might-guy",
+    "name": "Might Guy",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
+    "image_source": "AniList Character DB (ID: 307, \"Guy Might\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "sai",
+    "name": "Sai",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1901-vJRGRONNpaiG.jpg",
+    "image_source": "AniList Character DB (ID: 1901, \"Sai\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "temari",
+    "name": "Temari",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2174-XTX0TtzkZCnO.png",
+    "image_source": "AniList Character DB (ID: 2174, \"Temari\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kiba",
+    "name": "Kiba Inuzuka",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n3495-dtw0gHa5SOo6.png",
+    "image_source": "AniList Character DB (ID: 3495, \"Kiba Inuzuka\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "deidara",
+    "name": "Deidara",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b1902-JsEFRFwjmtZJ.png",
+    "image_source": "AniList Character DB (ID: 1902, \"Deidara\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kisame",
+    "name": "Kisame Hoshigaki",
+    "anime": "Naruto",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/2672-oxbHx8n3N7WY.jpg",
+    "image_source": "AniList Character DB (ID: 2672, \"Kisame Hoshigaki\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "sanji",
+    "name": "Sanji",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png",
+    "image_source": "AniList Character DB (ID: 305, \"Sanji\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "usopp",
+    "name": "Usopp",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
+    "image_source": "AniList Character DB (ID: 724, \"Usopp\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "robin",
+    "name": "Nico Robin",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
+    "image_source": "AniList Character DB (ID: 61, \"Robin Nico\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "chopper",
+    "name": "Tony Tony Chopper",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg",
+    "image_source": "AniList Character DB (ID: 309, \"Chopper Tony Tony\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "franky",
+    "name": "Franky",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png",
+    "image_source": "AniList Character DB (ID: 64, \"Franky\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "brook",
+    "name": "Brook",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png",
+    "image_source": "AniList Character DB (ID: 5627, \"Brook\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "jinbe",
+    "name": "Jinbe",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b18938-yZANEfjsVhW4.png",
+    "image_source": "AniList Character DB (ID: 18938, \"Jinbe\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "shanks",
+    "name": "Shanks",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png",
+    "image_source": "AniList Character DB (ID: 727, \"Shanks\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "ace",
+    "name": "Portgas D. Ace",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg",
+    "image_source": "AniList Character DB (ID: 2072, \"Ace Portgas\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "sabo",
+    "name": "Sabo",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b32893-3weZS61cdwLD.png",
+    "image_source": "AniList Character DB (ID: 32893, \"Sabo\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "law",
+    "name": "Trafalgar Law",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg",
+    "image_source": "AniList Character DB (ID: 13767, \"Law Trafalgar\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "hancock",
+    "name": "Boa Hancock",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png",
+    "image_source": "AniList Character DB (ID: 16342, \"Hancock Boa\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "mihawk",
+    "name": "Dracule Mihawk",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
+    "image_source": "AniList Character DB (ID: 2064, \"Dracule Mihawk\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "blackbeard",
+    "name": "Blackbeard",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b3331-7ZJDc4BNv9Yp.jpg",
+    "image_source": "AniList Character DB (ID: 3331, \"Teach Marshall\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "kaido",
+    "name": "Kaido",
+    "anime": "One Piece",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46109-MT7Hm4Bk93In.png",
+    "image_source": "AniList Character DB (ID: 46109, \"Kaidou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "megumi",
+    "name": "Megumi Fushiguro",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
+    "image_source": "AniList Character DB (ID: 126635, \"Megumi Fushiguro\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "yuta",
+    "name": "Yuta Okkotsu",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b129571-GHJk7gviHOOw.jpg",
+    "image_source": "AniList Character DB (ID: 129571, \"Yuuta Okkotsu\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "geto",
+    "name": "Suguru Geto",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png",
+    "image_source": "AniList Character DB (ID: 133699, \"Suguru Getou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "toji",
+    "name": "Toji Fushiguro",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg",
+    "image_source": "AniList Character DB (ID: 162722, \"Touji Fushiguro\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "nanami",
+    "name": "Kento Nanami",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
+    "image_source": "AniList Character DB (ID: 133704, \"Kento Nanami\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "maki",
+    "name": "Maki Zenin",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
+    "image_source": "AniList Character DB (ID: 134167, \"Maki Zenin\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "toge",
+    "name": "Toge Inumaki",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157115-kdhRYQdVhH95.png",
+    "image_source": "AniList Character DB (ID: 157115, \"Toge Inumaki\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "panda",
+    "name": "Panda",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137974-9qnK3DPrvLKh.jpg",
+    "image_source": "AniList Character DB (ID: 137974, \"Panda\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "choso",
+    "name": "Choso",
+    "anime": "Jujutsu Kaisen",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b157116-2jYQf3y8NeTZ.png",
+    "image_source": "AniList Character DB (ID: 157116, \"Chousou\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "armin",
+    "name": "Armin Arlert",
+    "anime": "Attack on Titan",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png",
+    "image_source": "AniList Character DB (ID: 46494, \"Armin Arlert\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "erwin",
+    "name": "Erwin Smith",
+    "anime": "Attack on Titan",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png",
+    "image_source": "AniList Character DB (ID: 46496, \"Erwin Smith\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "hange",
+    "name": "Hange Zoe",
+    "anime": "Attack on Titan",
+    "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png",
+    "image_source": "AniList Character DB (ID: 71121, \"Hange Zoe\")",
+    "license": "Public AniList API reference URL (promotional character portrait)",
+    "verified": true
+  },
+  {
+    "id": "historia",
+    "name": "Historia Reiss",
+    "anime": "Attack on Titan",
+    "image": "",
+    "image_source": "unavailable",
+    "license": "none",
+    "verified": false
+  }
+]

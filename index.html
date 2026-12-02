@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime AI — Chat With Your Favorite Anime Characters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- ══════════ DEDICATED WELCOME PAGE (BEFORE MESSAGE PAGE) ══════════ -->
+  <section class="welcome-screen" id="welcomeScreen" aria-label="Welcome to Anime AI">
+    <div class="welcome-card">
+      <div class="welcome-avatar" id="welcomeAvatar"></div>
+      <div class="welcome-copy">
+        <span class="eyebrow">ANIME AI · TANJIRO KAMADO</span>
+        <h1 class="welcome-title">「こんにちは！」 <span style="color:var(--accent);font-size:0.75em;">Konnichiwa!</span></h1>
+        <p class="welcome-jp" id="welcomeGreetingText">「こんにちは！ようこそ、Anime AIへ！僕は竈門炭治郎です。今日は何について話しましょうか？」</p>
+        <p class="welcome-en" id="welcomeSubtitle">“Hello! Welcome to Anime AI! I'm Tanjiro Kamado. What would you like to talk about today?”</p>
+        <div class="welcome-actions">
+          <button class="btn btn--primary" id="enterChatBtn" type="button">Enter Chat →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ MAIN CHATGPT-STYLE APP ══════════ -->
+  <div class="layout" id="appLayout" hidden>
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__top">
+        <div class="brand">
+          <div class="brand__mark">絆</div>
+          <div>
+            <strong class="brand__name">ANIME AI</strong>
+            <span class="llm-dot" id="llmStatusText">Checking AI...</span>
+          </div>
+        </div>
+        <button class="btn btn--primary btn--sm" id="newChatBtn" type="button">＋ New Chat</button>
+      </div>
+
+      <div class="sidebar__nav">
+        <button class="side-tab active" data-panel="chat" type="button">💬 Chat</button>
+        <button class="side-tab" data-panel="gallery" type="button">🎭 Gallery</button>
+        <button class="side-tab" data-panel="settings" type="button">⚙ Settings</button>
+      </div>
+
+      <div class="sidebar__filters">
+        <input type="text" id="sideSearch" placeholder="Search characters or anime..." aria-label="Search characters" />
+        <div class="filter-row">
+          <select id="sideAnimeFilter" aria-label="Filter by anime">
+            <option value="all">All Anime</option>
+          </select>
+          <button class="chip-btn" id="sideFavToggle" type="button" title="Show Favorites Only">♡ Favs</button>
+        </div>
+      </div>
+
+      <div class="sidebar__list" id="sidebarCharList"></div>
+
+      <div class="sidebar__footer">
+        <button class="btn btn--ghost btn--sm" id="openAddCharBtn" type="button" style="width:100%;">＋ Add / Summon Character</button>
+      </div>
+    </aside>
+
+    <!-- Center Workspace -->
+    <main class="main">
+      <!-- PANEL 1: CHATGPT-STYLE CONVERSATION -->
+      <section class="panel-view" id="panel-chat">
+        <header class="chat-header">
+          <div class="chat-header__left">
+            <button class="icon-btn mobile-only" id="mobileMenuBtn" type="button" aria-label="Open character sidebar">☰</button>
+            <div class="header-avatar" id="headerAvatar"></div>
+            <div>
+              <div class="header-title-row">
+                <h2 id="headerCharName">Tanjiro Kamado</h2>
+                <span class="pill" id="headerCharAnime">Demon Slayer</span>
+                <span class="pill pill--role" id="headerCharRole">Hero</span>
+              </div>
+              <p class="header-sub" id="headerCharPersonality"></p>
+            </div>
+          </div>
+
+          <div class="chat-header__controls">
+            <span class="online-pill" id="headerOnlinePill">Online</span>
+            <select id="spoilerSelect" class="compact-select" aria-label="Spoiler protection">
+              <option value="no-spoilers">🛡️ No Spoilers</option>
+              <option value="anime-only">📺 Anime-Only</option>
+              <option value="full-spoilers">📖 Full Spoilers</option>
+            </select>
+            <select id="chatLangSelect" class="compact-select" aria-label="Language"></select>
+            <button class="icon-btn" id="headerFavBtn" type="button" title="Toggle Favorite">♡</button>
+            <button class="icon-btn" id="voiceMuteBtn" type="button" title="Mute / Unmute Voice">🔊</button>
+            <button class="icon-btn" id="voicePauseBtn" type="button" title="Pause / Resume Speech">⏸</button>
+            <button class="icon-btn" id="voiceRepeatBtn" type="button" title="Repeat Last Answer">↻</button>
+            <button class="btn btn--ghost btn--sm" id="clearChatBtn" type="button">Clear</button>
+          </div>
+        </header>
+
+        <!-- Scrollable Messages -->
+        <div class="chat-scroll" id="chatScroll">
+          <div class="chat-empty" id="chatEmpty" hidden>
+            <div class="chat-empty__pic" id="emptyCharPic"></div>
+            <h3 id="emptyCharTitle">Ask Tanjiro anything</h3>
+            <p class="muted">Coding, math, science, interview prep, translation, or anime — in any language.</p>
+            <div class="prompt-chips" id="promptChips"></div>
+          </div>
+          <div class="messages-list" id="messagesList"></div>
+          <div class="typing-indicator" id="typingIndicator" hidden>
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span id="typingText">Thinking...</span>
+          </div>
+        </div>
+
+        <!-- Live Speaking Subtitles -->
+        <div class="live-subtitle-bar" id="liveSubtitleBar" hidden>
+          <span class="live-subtitle-bar__speaker" id="liveSubtitleSpeaker"></span>
+          <span class="live-subtitle-bar__text" id="liveSubtitleText"></span>
+        </div>
+
+        <!-- Bottom Composer -->
+        <form class="composer" id="chatForm">
+          <button class="icon-btn mic-btn" id="micBtn" type="button" title="Speech-to-Text Microphone">🎤</button>
+          <textarea
+            id="chatInput"
+            rows="1"
+            placeholder="Message Tanjiro Kamado in English, தமிழ், हिन्दी, 日本語, or any language..."
+            required
+          ></textarea>
+          <button class="btn btn--primary" type="submit">Send ↑</button>
+        </form>
+      </section>
+
+      <!-- PANEL 2: CHARACTER PROFILE & GALLERY -->
+      <section class="panel-view gallery-view" id="panel-gallery" hidden>
+        <header class="gallery-header">
+          <div>
+            <h2>Character Profile &amp; Gallery</h2>
+            <p class="muted" id="galleryCountMeta">Browse characters across 26+ anime series.</p>
+            <div class="gallery-cats" id="galleryCats" style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="chip-btn active" data-cat="all" type="button">All Characters</button>
+              <button class="chip-btn" data-cat="popular" type="button">★ Popular</button>
+              <button class="chip-btn" data-cat="favorites" type="button">♥ Favorites</button>
+              <button class="chip-btn" data-cat="recent" type="button">🆕 Recently Added</button>
+            </div>
+          </div>
+          <div class="gallery-filters">
+            <input type="text" id="gallerySearch" placeholder="Search character or anime..." />
+            <select id="galleryAnimeFilter"><option value="all">All Anime Series</option></select>
+            <select id="galleryRoleFilter">
+              <option value="all">All Roles</option>
+              <option value="Hero">Hero</option>
+              <option value="Heroine">Heroine</option>
+              <option value="Supporting">Supporting</option>
+              <option value="Villain">Villain</option>
+              <option value="Main">Main</option>
+              <option value="Side">Side</option>
+            </select>
+          </div>
+        </header>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <!-- PANEL 3: SETTINGS (LLM API KEY & VOICE) -->
+      <section class="panel-view settings-view" id="panel-settings" hidden>
+        <div class="settings-cards">
+          <div class="card-panel">
+            <h3>AI Intelligence API Key (.env)</h3>
+            <p class="muted small">
+              Connect a real LLM API key so every character answers coding, math, science, career, and multilingual questions with ChatGPT-level intelligence. Stored securely on the server in <code>.env</code>.
+            </p>
+            <form id="apiConfigForm" class="stack-form">
+              <select id="apiProvider">
+                <option value="gemini">Google Gemini (gemini-3.8-flash)</option>
+                <option value="openai">OpenAI (gpt-4o-mini)</option>
+              </select>
+              <input type="password" id="apiKeyInput" placeholder="Enter your API key..." required />
+              <button class="btn btn--primary" type="submit">Save &amp; Connect AI</button>
+            </form>
+            <p class="muted small" id="apiSaveStatus"></p>
+          </div>
+
+          <div class="card-panel">
+            <h3>Voice &amp; Language Studio</h3>
+            <label class="field">
+              <span>Preferred Language &amp; Accent</span>
+              <select id="settingsLangSelect"></select>
+            </label>
+            <label class="field">
+              <span>Spoiler Protection</span>
+              <select id="settingsSpoilerSelect">
+                <option value="no-spoilers">No Spoilers (Default)</option>
+                <option value="anime-only">Anime-Only Spoilers</option>
+                <option value="full-spoilers">Full Anime &amp; Manga Spoilers</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Character Voice Archetype (Gender-Matched)</span>
+              <select id="voiceArchetypeSelect"></select>
+            </label>
+            <label class="field">
+              <span>Emotion Voice Acting</span>
+              <select id="emotionSelect">
+                <option value="auto">🎭 Auto-Detect from Dialogue</option>
+                <option value="happy">😊 Happy</option>
+                <option value="funny">😄 Funny</option>
+                <option value="excited">⚡ Excited</option>
+                <option value="confident">😎 Confident</option>
+                <option value="serious">😐 Serious</option>
+                <option value="mysterious">🕵️ Mysterious</option>
+                <option value="whispering">🤫 Whispering</option>
+                <option value="sad">😢 Sad</option>
+                <option value="crying">😭 Crying</option>
+                <option value="scared">😨 Scared</option>
+                <option value="angry">😠 Angry</option>
+                <option value="shouting">📢 Shouting</option>
+                <option value="romantic">💖 Romantic</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>System Synthetic Voice</span>
+              <select id="voiceSelect"></select>
+            </label>
+            <div class="slider-grid">
+              <label class="field">
+                <span>Pitch: <strong id="pitchVal">1.00</strong></span>
+                <input type="range" id="pitchSlider" min="0.6" max="1.5" step="0.02" value="1.0" />
+              </label>
+              <label class="field">
+                <span>Speed: <strong id="rateVal">1.00</strong></span>
+                <input type="range" id="rateSlider" min="0.7" max="1.4" step="0.02" value="1.0" />
+              </label>
+              <label class="field">
+                <span>Volume: <strong id="volVal">100%</strong></span>
+                <input type="range" id="volSlider" min="0.2" max="1.0" step="0.05" value="1.0" />
+              </label>
+            </div>
+            <p class="muted small" id="voiceAuthBadge" style="margin:6px 0 8px;">Voice Authorization: Original AI Voice (Synthetic)</p>
+            <div class="inline-form">
+              <button class="btn btn--primary btn--sm" id="previewVoiceBtn" type="button">▶ Preview Voice</button>
+              <button class="btn btn--ghost btn--sm" id="previewJaBtn" type="button">🇯🇵 Preview JA</button>
+              <button class="btn btn--ghost btn--sm" id="previewEnBtn" type="button">🇺🇸 Preview EN</button>
+              <button class="btn btn--ghost btn--sm" id="resetVoiceBtn" type="button">Reset Character Default</button>
+            </div>
+            <label class="field-check">
+              <input type="checkbox" id="autoSpeakToggle" checked />
+              <span>Automatically speak AI responses (Synthetic Alternative Voices)</span>
+            </label>
+            <label class="field-check">
+              <input type="checkbox" id="globalMuteToggle" />
+              <span>Mute all character voices globally</span>
+            </label>
+            <label class="field-check">
+              <input type="checkbox" id="subtitlesToggle" checked />
+              <span>Show live subtitles while speaking</span>
+            </label>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ══════════ CHARACTER MANAGEMENT MODAL ══════════ -->
+  <div class="modal-backdrop" id="addModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal__head">
+        <h3>Character Management System</h3>
+        <button class="icon-btn" id="closeAddModal" type="button">✕</button>
+      </div>
+      <form id="jikanForm" class="inline-form">
+        <input type="text" id="jikanInput" placeholder="Quick search MyAnimeList (e.g. Gintoki, Lelouch)..." required />
+        <button class="btn btn--primary btn--sm" type="submit">Search</button>
+      </form>
+      <div class="jikan-results" id="jikanResults"></div>
+      <details class="manual-box" open>
+        <summary>Add or Edit Custom Character</summary>
+        <form id="manualForm" class="stack-form">
+          <input type="hidden" id="manualEditId" value="" />
+          <input type="text" id="manualName" placeholder="Character Name" required />
+          <input type="text" id="manualAnime" placeholder="Anime Series" required />
+          <div class="inline-form">
+            <select id="manualRole">
+              <option value="Hero">Hero</option>
+              <option value="Heroine">Heroine</option>
+              <option value="Supporting">Supporting</option>
+              <option value="Villain">Villain</option>
+              <option value="Main">Main</option>
+              <option value="Side">Side</option>
+            </select>
+            <select id="manualGender">
+              <option value="male">Male Voice</option>
+              <option value="female">Female Voice</option>
+            </select>
+          </div>
+          <input type="url" id="manualImage" placeholder="Profile Picture URL (optional)" />
+          <input type="text" id="manualPersonality" placeholder="Personality (e.g. calm, analytical, kind)" required />
+          <input type="text" id="manualBio" placeholder="Biography" />
+          <input type="text" id="manualAbilities" placeholder="Powers &amp; Abilities" />
+          <input type="text" id="manualRelationships" placeholder="Relationships" />
+          <input type="text" id="manualInstructions" placeholder="Character-specific AI instructions (optional)" />
+          <button class="btn btn--primary" type="submit">Save Character &amp; Chat</button>
+        </form>
+      </details>
+      <div id="customManageList" class="stack-form"></div>
+    </div>
+  </div>
+
+  <script src="characters.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

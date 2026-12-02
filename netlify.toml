@@ -1,0 +1,7 @@
+[build]
+  command = "node scripts/build_netlify_dist.cjs"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  included_files = ["data/**", "anime_kb.js"]
